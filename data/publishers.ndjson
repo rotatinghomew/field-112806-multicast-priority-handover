@@ -1,0 +1,2 @@
+{"id":"up-a","group":"warning","kinds":["water","diagnostic"],"station":"source-main"}
+{"id":"up-b","group":"warning","kinds":["water"],"station":"source-backup"}

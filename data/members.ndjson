@@ -1,0 +1,4 @@
+{"id":"m1","station":"hill-a","group":"warning","kinds":["water"],"since":0,"until":14}
+{"id":"m2","station":"hill-b","group":"warning","kinds":["water"],"since":0,"until":50}
+{"id":"m3","station":"tech-a","group":"warning","kinds":["water","diagnostic"],"since":0,"until":52}
+{"id":"m4","station":"hill-a","group":"warning","kinds":["water"],"since":22,"until":54}

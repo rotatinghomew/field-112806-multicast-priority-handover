@@ -1,0 +1,70 @@
+{
+  "members": {
+    "fields": [
+      "id",
+      "station",
+      "group",
+      "kinds",
+      "since",
+      "until"
+    ],
+    "references": []
+  },
+  "publishers": {
+    "fields": [
+      "id",
+      "group",
+      "kinds",
+      "station"
+    ],
+    "references": []
+  },
+  "switches": {
+    "fields": [
+      "id",
+      "at",
+      "kind",
+      "source",
+      "group",
+      "types"
+    ],
+    "references": [
+      [
+        "source",
+        "publishers",
+        false
+      ]
+    ]
+  },
+  "messages": {
+    "fields": [
+      "id",
+      "at",
+      "source",
+      "group",
+      "type",
+      "seq",
+      "message",
+      "version",
+      "verified"
+    ],
+    "references": [
+      [
+        "source",
+        "publishers",
+        false
+      ]
+    ]
+  },
+  "delivery": {
+    "fields": [
+      "id",
+      "at",
+      "station",
+      "message",
+      "version",
+      "outcome"
+    ],
+    "references": []
+  }
+}

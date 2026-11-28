@@ -1,0 +1,7 @@
+{"id":"p1","at":8,"source":"up-a","group":"warning","type":"water","seq":22,"message":"high-a","version":1,"verified":true}
+{"id":"p2","at":11,"source":"up-a","group":"warning","type":"diagnostic","seq":24,"message":"sensor-d","version":1,"verified":true}
+{"id":"p3","at":13,"source":"up-b","group":"warning","type":"water","seq":1,"message":"high-a","version":1,"verified":true}
+{"id":"p4","at":15,"source":"up-b","group":"warning","type":"diagnostic","seq":2,"message":"sensor-d","version":2,"verified":true}
+{"id":"p5","at":16,"source":"up-b","group":"warning","type":"water","seq":3,"message":"high-a","version":2,"verified":true}
+{"id":"p6","at":19,"source":"up-a","group":"warning","type":"water","seq":26,"message":"high-a","version":3,"verified":true}
+{"id":"p7","at":24,"source":"up-b","group":"warning","type":"water","seq":5,"message":"high-b","version":1,"verified":true}

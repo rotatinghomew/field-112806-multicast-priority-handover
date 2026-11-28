@@ -1,0 +1,4 @@
+{"id":"s1","at":0,"kind":"live","source":"up-a","group":"warning","types":["water","diagnostic"]}
+{"id":"s2","at":10,"kind":"pending","source":"up-b","group":"warning","types":["water"]}
+{"id":"s3","at":13,"kind":"live","source":"up-b","group":"warning","types":["water"]}
+{"id":"s4","at":17,"kind":"withdrawn","source":"up-a","group":"warning","types":["water","diagnostic"]}
