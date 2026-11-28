@@ -66,5 +66,24 @@
       "outcome"
     ],
     "references": []
+  },
+  "corrections": {
+    "fields": [
+      "id",
+      "at",
+      "group",
+      "type",
+      "message",
+      "version",
+      "approvedBy"
+    ],
+    "references": []
+  },
+  "groupOwners": {
+    "fields": [
+      "id",
+      "reviewer"
+    ],
+    "references": []
   }
 }

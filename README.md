@@ -14,5 +14,7 @@
 - `data/switches.ndjson`。可用字段为 `id at kind source group types`。kind 为 live、pending、withdrawn。确认针对具体源和消息类别。
 - `data/messages.ndjson`。可用字段为 `id at source group type seq message version verified`。seq 是源级序号。message 是同一业务告警号，version 递增可表示新的更正内容。
 - `data/delivery.ndjson`。可用字段为 `id at station message version outcome`。outcome 为 confirmed 或 link-down，来自演练接收点。
+- `data/corrections.ndjson`。可用字段为 `id at group type message version approvedBy`。approvedBy 为现场审核方。只有学校指定的审核方才可确认该组告警的正式修订。
+- `data/groupOwners.ndjson`。可用字段为 `id reviewer`。reviewer 为值守组批准更正的角色。
 
 `src/data.mjs` 提供按来源读取原始对象的入口，`data/format.json` 保存导出字段和引用的对应关系。
