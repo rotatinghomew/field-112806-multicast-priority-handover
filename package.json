@@ -8,6 +8,7 @@
   },
   "scripts": {
     "data": "node src/data.mjs",
+    "drill": "node src/drill.mjs",
     "test": "node --test"
   }
 }
